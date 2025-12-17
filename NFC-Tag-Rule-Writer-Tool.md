@@ -1,5 +1,4 @@
-# NFCTagWriter wiki!
-阅读关键文件以总结应用功能：
+# NFC Tag Rule Writer Tool
 
 ## NFCTagWriter App 功能总结
 
@@ -136,7 +135,7 @@ iOS NFC 标签读写应用，支持两类标签：
 
 ### 7. 使用场景
 
-1. 规则管理：通过 NFC 标签激活/停用 Firewalla 规则
+1. 规则管理：通过 NFC 标签激活/停用 Rule
 2. 安全访问：使用密码保护标签，防止未授权写入
 3. 数据验证：通过校验和确保数据完整性
 4. Deep Linking：通过 URL 打开应用并显示详细信息
